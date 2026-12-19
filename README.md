@@ -44,6 +44,7 @@ I'm a cyber security student interested in **threat intelligence, network securi
 
 | Project | What it does | Stack |
 |---|---|---|
+| [BEHROOPIA](https://github.com/talha-cybersec/BEHROOPIA) | Threat intelligence for Pakistani mobile-wallet scams: links Roman Urdu, Urdu and English scam messages to the wallets behind them, with a fraud-ring map, Discord bot and STIX 2.1 export (group project) | Python, Streamlit, scikit-learn, NetworkX, STIX 2.1 |
 | [YARA-Malware-Scanner](https://github.com/talha-cybersec/YARA-Malware-Scanner) | Malware scanner with custom YARA rules for ransomware, trojan and suspicious indicators, plus MD5/SHA256 hashing, entropy analysis, PE detection and HTML reports (group project) | Python, YARA, Tkinter |
 | [Scheduler-Manipulator](https://github.com/talha-cybersec/Scheduler-Manipulator) | Live Linux CPU-scheduler manipulation (renice, taskset, core pinning) with a real priority-inversion demo and React dashboard (group project) | C, Python, Flask, React |
 | [Network-Health-Monitor](https://github.com/talha-cybersec/Network-Health-Monitor) | Measures TCP latency, jitter and DNS resolution for any host and gives it a 0–100 network health score | Python, sockets, Tkinter |
